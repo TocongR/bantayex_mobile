@@ -168,8 +168,8 @@
                     android:layout_height="340dp"
                     android:layout_marginBottom="8dp"/>
 
-                <!-- Explicit arrows for students who don't swipe; kept compact
-                     and outlined so they stay visually behind the question card. -->
+                <!-- Explicit arrows for students who don't swipe; outlined
+                     so they stay visually behind the question card. -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -182,7 +182,7 @@
                         android:layout_width="0dp"
                         android:layout_weight="1"
                         android:text="← Previous"
-                        style="@style/Widget.App.Button.Outlined.Compact" />
+                        style="@style/Widget.App.Button.Outlined.Small" />
 
                     <Button
                         android:id="@+id/btnNextQuestion"
@@ -190,7 +190,7 @@
                         android:layout_weight="1"
                         android:layout_marginStart="8dp"
                         android:text="Next →"
-                        style="@style/Widget.App.Button.Outlined.Compact" />
+                        style="@style/Widget.App.Button.Outlined.Small" />
 
                 </LinearLayout>
 
